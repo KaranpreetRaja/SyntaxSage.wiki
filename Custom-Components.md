@@ -6,12 +6,6 @@ Account is a class that defines the user and holds instance variables which repr
 
 ***
 
-## Login
-
-### main
-
-***
-
 ## SelectionButton
 An extension of button which has a property that defines weather the button is selected or not.
 
