@@ -6,6 +6,12 @@ Account is a class that defines the user and holds instance variables which repr
 
 ***
 
+## Question
+
+Question is a class that defines the question and holds instance variables which represent question information (for syntax testing).
+
+***
+
 ## SelectionButton
 An extension of button which has a property that defines weather the button is selected or not.
 
