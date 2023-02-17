@@ -2,27 +2,7 @@
 
 ## Account
 
-### Account
-
-Constructor for the Account class.
-
-### getUsername
-
-Returns username.
-
-### getID
-
-Returns ID.
-
-### setUsername
-
-### setPassword
-
-### getClasses
-
-### enrollClasses
-
-### unenrollClasses
+Account is a class that defines the user and holds instance variables which represent user information.
 
 ***
 
@@ -33,34 +13,21 @@ Returns ID.
 ***
 
 ## SelectionButton
-
-### SelectionButton
-
-### isSelected
-
-### setSelected
-
-### switchSelected
+An extension of button which has a property that defines weather the button is selected or not.
 
 ***
 
 ## MultipleChoiceButton
 
-### MultipleChoiceButton
-
-### switchSelected
+An extension of button which has a property that defines weather the button has been clicked on or not.
 
 ***
 
 ## Session
-
-### Session
-
-### getNextQuestion
+A session object which represents a quiz session. Sessions contain all the questions which are asked in each lecture.
 
 ***
 
 ## Tabs
-
-### Tabs
+An object used by the classes that use a TabbedPane.
 
