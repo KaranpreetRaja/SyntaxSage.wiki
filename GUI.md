@@ -21,4 +21,9 @@ This JFrame is a frame that opens up whenever a lesson session begins, it has a 
 ***
 
 ## Login
-Login which uses Java swing components (JFeild's) in order to take input which then creates a new instance of the Account class and accesses the Database.
+Login which uses Java swing components (JField) in order to take input to look for an instance of the Account class inside of the Database.
+
+***
+
+## SignUpPage
+Sign Up which uses Java swing componenets (JField) in order to take input which then creates a new instance of the Account class and adds it to the Database.
