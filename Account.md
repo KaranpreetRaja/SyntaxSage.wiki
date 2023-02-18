@@ -29,12 +29,12 @@ Constructor for the Account class that sets default values for all the propertie
 ``` java
 return void
 ```
-## public Account(int ID) throws SQLException
+## public Account(int ID) 
 Constructor for the Account class that retrieves account information from the database based on the provided ID.
 ``` java
 return void
 ```
-## public static Account getAccount(int ID) throws SQLException
+## public static Account getAccount(int ID) 
 A static method that creates and returns an instance of the Account class based on the provided ID.
 ``` java
 return void
@@ -45,16 +45,16 @@ A static method that creates a new account and adds it to the database.
 return void
 ```
 
-## public static int signIn(String username, String password) throws SQLException
+## public static int signIn(String username, String password) 
 A static method that checks if a username and password match any existing accounts in the database and returns the ID of the matched account.
 ``` java
 return ID 
 ```
 
-## public int signUp(String username, String password, ArrayList<String> courses) throws SQLException
-A method that checks if a provided username already exists in the database and, if not, creates a new account and returns the ID of the new account.
+## public int signUp(String username, String password, ArrayList<String> courses) 
+A method that checks for the user in the database if present returns -1 otherwise creates a new Account and updates the list in database and returns the size of the list.
  ``` java
-return ID 
+return sizeOfAccountList or -1 
 ```
 
 ## public Account getAccount()
