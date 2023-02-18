@@ -9,11 +9,11 @@ The Account class has the following properties:
 
 ID: an integer representing the account ID 
 
-username: a string representing the account username
+username:   a string representing the account username
 
-password: a string representing the account password
+password:   a string representing the account password
 
-courses: a string representing the courses associated with the account
+courses:    a string representing the courses associated with the account
 
 experience: a string representing the experience associated with the account
 
