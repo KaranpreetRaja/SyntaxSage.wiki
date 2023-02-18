@@ -6,12 +6,19 @@ The Account class is part of the CustomComponents package and is responsible for
 ## Properties
 The Account class has the following properties:
 
-ID: an integer representing the account ID
+ID: an integer representing the account ID 
+
 username: a string representing the account username
+
 password: a string representing the account password
+
 courses: a string representing the courses associated with the account
+
 experience: a string representing the experience associated with the account
+
+
 creationDate: a string representing the date the account was created
+
 ## Methods
 The Account class has the following methods:
 
