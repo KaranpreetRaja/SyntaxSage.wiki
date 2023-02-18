@@ -5,6 +5,7 @@ The Account class is part of the CustomComponents package and is responsible for
 
 ## Properties
 The Account class has the following properties:
+```java
 
 ID: an integer representing the account ID 
 
@@ -18,6 +19,7 @@ experience: a string representing the experience associated with the account
 
 
 creationDate: a string representing the date the account was created
+```
 
 ## Methods
 The Account class has the following methods:
