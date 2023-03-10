@@ -33,6 +33,11 @@ An object used by the classes that use a TabbedPane.
 
 ***
 
+## ProgressBar
+A class that implements the Progress Bar, which allows a user to view how much progress they have in a given course in the program.
+
+***
+
 ## Badge
 A class that implements the Badge system (apart of the Awards system).
 
