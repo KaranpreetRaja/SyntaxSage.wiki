@@ -16,7 +16,7 @@ Page navigator uses a TabbedPane in order to create a system with multiple tabs 
 ***
 
 ## Session Frame
-This JFrame is a frame that opens up whenever a lesson session begins. It contains either the multiple choice or multiple select question.
+A screen that opens up whenever a lesson session begins. It contains either the multiple choice or multiple select question.
 
 ***
 
