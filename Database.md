@@ -84,3 +84,18 @@ Reterives password from the database whose Username matches the Username passed 
  return String
  delimiter= ", "
  ```
+
+***
+
+## AccountDB
+A class that contains operations relating to the Account Database.
+
+***
+
+## Course
+A class that contains operations relating to the Course Database.
+
+***
+
+## DatabaseInterface
+An interface of which other database classes extend off of, simplifying the switch between the stub database and real database.
