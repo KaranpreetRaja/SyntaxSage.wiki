@@ -10,11 +10,6 @@ A screen which contains a multiple select question. Users are given a question, 
 
 ***
 
-## PageNavigator
-Page navigator uses a TabbedPane in order to create a system with multiple tabs that can be switched between.
-
-***
-
 ## Session Frame
 A screen that opens up whenever a lesson session begins. It contains either the multiple choice or multiple select question.
 
