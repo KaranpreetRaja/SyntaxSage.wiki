@@ -1,12 +1,6 @@
 # Markdown For Database Class
-## Note (Make these changes first to the connectToDataBase()): 
-```java
- String url="jdbc:mysql://localhost:3306/database_Name";
- ```
- ```java
-  String uname="username_for_database"";
-  String passwordForDB="password_for_database";
- ```
+## Note
+> To simplify usage for TAs, we have switched from a local database system to a remote database system (MySQL instance hosted on a RHEL server, with 99.9% uptime). 
  
  # Structure and Methods of Database Class
 
