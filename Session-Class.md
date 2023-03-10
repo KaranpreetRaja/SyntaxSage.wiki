@@ -5,6 +5,7 @@ param2:public int noQuestions
 param3:public int curQuestion
 param4:public Question[] questions
 ```
+
 ## Constructor
 ```java
  public Session() {
@@ -26,6 +27,7 @@ param4:public Question[] questions
     }
 
    ```
+
 ## public Question getNextQuestion()
 Returns object of Class Question 
 ``` java
