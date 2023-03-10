@@ -1,4 +1,5 @@
 # Question Class
+
 ```java
 param1:private int id
 param2:private static int CUR_ID = 0;
@@ -7,6 +8,7 @@ param4:private String[] options;
 param5:private String[] answers;
 param6:public static int noAns = 4;
 ```
+
 ## Constructor
 ```java
 public Question(String prompt, String[] options, String[] answers) {
@@ -18,6 +20,7 @@ public Question(String prompt, String[] options, String[] answers) {
         
     }
  ```
+
  ## public int getId()
  ```java	 
  return this.id
