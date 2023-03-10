@@ -31,3 +31,33 @@ A session object which represents a quiz session. Sessions contain all the quest
 ## Tabs
 An object used by the classes that use a TabbedPane.
 
+***
+
+## Badge
+A class that implements the Badge system (apart of the Awards system).
+
+***
+
+## Criteria
+A class that implements the Criteria system (apart of the Awards system). Used for determining which users are eligible for badges/awards.
+
+***
+
+## CourseCompleted
+A class that handles information about which courses a user has completed (apart of the Awards system).
+
+***
+
+## FirstLessonCompleted
+A class that handles information about a user completing their first lesson (apart of the Awards system).
+
+***
+
+## NoMistakes
+A class that handles information about a user making no mistakes in their lessons (apart of the Awards system).
+
+***
+
+## CustomException
+A class with various custom exceptions (AccountNotFoundException, AccountSignUpException, AccountUsernameException).
+
