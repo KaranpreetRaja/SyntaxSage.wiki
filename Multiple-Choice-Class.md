@@ -10,7 +10,7 @@ The `MultipleChoiceButton` class is a custom button that extends the `SelectionB
 
 - `void switchSelected()`: Changes the selected state of the button. If the button is being selected, it also deselects all other `SelectionButton`s in the same parent container.
 
-## Example usage
+## Example Usage
 
 ```java
 MultipleChoiceButton button = new MultipleChoiceButton("Choice 1");
