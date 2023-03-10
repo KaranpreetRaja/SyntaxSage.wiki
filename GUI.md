@@ -1,12 +1,12 @@
 # Description of the classes inside the GUI package.
 
 ## MultipleChoice
-A plane which contains the format for a multiple choice question.
+A screen which contains a multiple choice question. Users are given a question, and there is only one correct answer for that question that can be chosen.
 
 ***
 
 ## Multiple Select
-A plane which contains the format for a multiple select question.
+A screen which contains a multiple select question. Users are given a question, and there are two correct answers for that question that can be chosen.
 
 ***
 
@@ -16,7 +16,7 @@ Page navigator uses a TabbedPane in order to create a system with multiple tabs 
 ***
 
 ## Session Frame
-This JFrame is a frame that opens up whenever a lesson session begins, it has a tabbed pane which is used to navigate between questions.
+This JFrame is a frame that opens up whenever a lesson session begins. It contains either the multiple choice or multiple select question.
 
 ***
 
@@ -26,7 +26,7 @@ Login which uses Java swing components (JField) in order to take input to look f
 ***
 
 ## SignUpPage
-Sign Up which uses Java swing componenets (JField) in order to take input which then creates a new instance of the Account class and adds it to the Database.
+Sign Up which uses Java swing components (JField) in order to take input which then creates a new instance of the Account class and adds it to the Database.
 
 ***
 
