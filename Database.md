@@ -1,4 +1,4 @@
-# Markdown For Database Class
+# Description of Database Class
 ## Note
 > To simplify usage for TAs, we have switched from a local database system to a remote database system (MySQL instance hosted on a RHEL server, with 99.9% uptime). 
  
