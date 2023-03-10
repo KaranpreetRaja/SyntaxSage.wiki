@@ -33,6 +33,16 @@ An object used by the classes that use a TabbedPane.
 
 ***
 
+## Enrollment
+A class that manages enrollment within a given course.
+
+***
+
+***
+
+## Lesson
+A class that manages lesson data within a given course (questions, answers, etc).
+
 ## ProgressBar
 A class that implements the Progress Bar, which allows a user to view how much progress they have in a given course in the program.
 
