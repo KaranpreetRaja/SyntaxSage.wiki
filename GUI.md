@@ -47,3 +47,9 @@ ProgressGUI contains the code required for the progress bar implementation, allo
 ## BadgeGUI
 
 BadgeGUI contains the code required for the badges implementation, allowing a user to view how far along they have come in their overall progress, by being awarded badges that correspond to the users progress.
+
+***
+
+## HomePage
+
+HomePage contains the code for the initial view when launching the application (allows the user to switch between the remote database and stub database).
