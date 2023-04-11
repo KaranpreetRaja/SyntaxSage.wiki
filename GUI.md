@@ -44,6 +44,6 @@ ProgressGUI contains the code required for the progress bar implementation, allo
 
 ***
 
-## ProgressGUI
+## BadgeGUI
 
-ProgressGUI contains the code required for the badges implementation, allowing a user to view how far along they have come in their overall progress, by being awarded badges that correspond to the users progress.
+BadgeGUI contains the code required for the badges implementation, allowing a user to view how far along they have come in their overall progress, by being awarded badges that correspond to the users progress.
