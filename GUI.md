@@ -34,3 +34,16 @@ Dashboard which acts as a home screen for users once they have signed in. Users 
 ## SyntaxDoc
 
 SyntaxDoc contains the code required for the Learning Pages user story (documentation for multiple different programming languages, to allow the user to study in the application).
+
+***
+
+## ProgressGUI
+
+ProgressGUI contains the code required for the progress bar implementation, allowing a user to view how far along they have come in their lesson progress.
+
+
+***
+
+## ProgressGUI
+
+ProgressGUI contains the code required for the badges implementation, allowing a user to view how far along they have come in their overall progress, by being awarded badges that correspond to the users progress.
