@@ -28,3 +28,9 @@ Sign Up which uses Java swing components (JField) in order to take input which t
 ## Dashboard
 
 Dashboard which acts as a home screen for users once they have signed in. Users are directed to this screen after sign in, and choose where to go from here (access a question, look at their profile, etc).
+
+***
+
+## SyntaxDoc
+
+SyntaxDoc contains the code required for the Learning Pages user story (documentation for multiple different programming languages, to allow the user to study in the application).
