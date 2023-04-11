@@ -3,7 +3,7 @@ Welcome to the SyntaxSage wiki!
 Each package is listed in the sidebar (on the right). Within each package, each major source code file with it's methods will be laid out in detail, which will give a better picture of the overall architecture of the SyntaxSage system.
 
 ### Iteration 3:
-In Iteration 3, we made some major changes in the structure of our source code. In the past iterations, our code was scattered around, but we took the effort in this iteration to include relevant methods in their appropriate classes (for example, the Database class now contains all relevant Database code). We also added some more user stories, like wrapping up the documentation screen and adding multi-language syntax testing support (Python, Java, and C++). We were able to fix all issues that were reported on the issue tracker. 
+In Iteration 3, we made some major changes in the structure of our source code (see the Refactoring Document for more details). In the past iterations, our code was scattered around, but we took the effort in this iteration to include relevant methods in their appropriate classes (for example, the Database class now contains all relevant Database code). We also added some more user stories (see the Planning Document for more details), like wrapping up the documentation screen and adding multi-language syntax testing support (Python, Java, and C++). We were able to fix all issues that were reported on the issue tracker. 
 
 ### Iteration 2:
 
